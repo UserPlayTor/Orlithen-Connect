@@ -33,6 +33,14 @@ Read receipts and typing are on by default. Switching one off in Settings works 
 
 A chat exported without a password can be read by anyone who gets the file. Notifications show message text unless you change that in Settings, so it can appear on a screen others can see.
 
+## Files, previews and the cache
+
+Automatic downloads are off until you turn them on, and then only fetch media from contacts you've accepted. Those files go into the app's own cache folder, unencrypted like files in Downloads. Thumbnails are encrypted there, in the same way as messages in the database. You can clear both under Storage & Performance.
+
+Storage figures, memory use and activity are measured on your computer when you open that page. They aren't stored or sent anywhere. The app reads the clipboard only when you choose Paste.
+
+Pinning, muting and marking as unread stay on the device where you do it.
+
 ## Several devices
 
 A device you link gets your whole history and can read and write as you, so only link devices that are yours. The link code is random, works once and expires after ten minutes. Your devices sync over the same end-to-end encrypted connections as your chats, with no server storing anything.
