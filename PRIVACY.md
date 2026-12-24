@@ -1,0 +1,52 @@
+# Privacy
+
+Orlithen Connect has no accounts, analytics, ads or Orlithen-run servers. Orlithen-Labs receives nothing from the app. Peer-to-peer isn't the same as anonymous, though, so here is who can see what.
+
+| Who | Can see | Can't see |
+| --- | --- | --- |
+| Your contact | Your messages, the files you send, name, Orlithen ID, when you're online, and usually your IP address | Your other contacts |
+| Anyone who has your ID | When you're online, and possibly your IP address. They can send a request. | Your name or messages, until you accept |
+| n0's lookup service and relays | Your ID, IP address, when you're online, and for relayed links, which IDs talk and how much | Message content and names |
+| People in a group with you | Your name, Orlithen ID, when you're online, usually your IP address, and what you write in the group | Your private chats and other contacts |
+| A helper you chose | Who you wrote to through them, when, and roughly how much | What you wrote |
+| GitHub | Your IP address, when the app checks for updates (you can turn this off in Settings) | Your ID, contacts, messages and files |
+| Others on your local network | That your ID is on this network | Message content and names |
+| Orlithen-Labs | Nothing | |
+
+## In transit
+
+Every connection is end-to-end encrypted and both sides prove their identity, using QUIC with TLS 1.3 as implemented by [iroh](https://iroh.computer). Your Orlithen ID is your public key, so whoever answers on it holds the matching secret key. Relays pass along traffic they can't decrypt.
+
+Compare IDs over a call or in person before trusting a contact with anything sensitive. Encryption doesn't help if someone gave you the wrong ID.
+
+## On your computer
+
+Message text, names and nicknames are encrypted (XChaCha20-Poly1305) in the local database. The keys sit in Windows Credential Manager, or your system keyring on Linux.
+
+This protects a copied database file. It doesn't protect against someone using your unlocked Windows account, or malware running in it. Contact IDs, times, message counts and delivery states aren't encrypted. Use BitLocker or device encryption for full protection of a lost laptop.
+
+## Groups
+
+Whoever makes a group is in charge of it: they alone invite, remove and rename. Everyone who joins learns the others' names and IDs and connects to them directly. An invitation shows only the group's name and size. Someone who is removed keeps what they already received.
+
+## Helpers
+
+A message held by a helper is signed with your identity and then encrypted with `age` (hybrid post-quantum) to a key only the recipient has. The helper deletes it once it's collected, or after 14 days. You choose who may help you, a helper has to turn helping on, and it only works between two people the helper has as contacts.
+
+Unlike live connections, held messages don't have forward secrecy: someone who later stole the recipient's keys **and** had copied the sealed message could read it.
+
+## Calls
+
+Calls travel over the same encrypted connection and are never recorded by the app. The time and length of each call are saved in the conversation on both computers. The microphone is opened only while you're calling, in a call, or testing it in Settings.
+
+## Files
+
+Files travel over the same encrypted connection and are never uploaded to a server. Nothing downloads until you click it. Received files go to your Downloads folder unencrypted, like any other download, and Windows marks them as coming from someone else. Treat them with the same care: encryption proves who sent a file, not that it's safe.
+
+## Limits worth knowing
+
+- **Recipients keep what you send.** They can copy, screenshot or share it. Removing a contact deletes only your copy.
+- **Direct links reveal IP addresses** to each other. A trustworthy VPN hides yours.
+- **Nobody can recover your identity.** Without a backup, losing the computer loses the ID and contacts.
+- **Backups are as strong as their password.** They contain your secret keys.
+- **This version hasn't had an independent security audit.** Don't rely on it where your safety depends on it.
