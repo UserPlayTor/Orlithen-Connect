@@ -33,6 +33,14 @@ Read receipts and typing are on by default. Switching one off in Settings works 
 
 A chat exported without a password can be read by anyone who gets the file. Notifications show message text unless you change that in Settings, so it can appear on a screen others can see.
 
+## Several devices
+
+A device you link gets your whole history and can read and write as you, so only link devices that are yours. The link code is random, works once and expires after ten minutes. Your devices sync over the same end-to-end encrypted connections as your chats, with no server storing anything.
+
+Your main device holds your identity. Linked devices have keys of their own, on a list your main device signs. Your contacts receive that list, so they can tell how many devices you have, but not their names. While several are on, a contact's app connects to each, so it can learn the IP address of each.
+
+Removing a device stops it from syncing, and contacts turn it away once they've received the new list. It can't erase what the device already has. If a device is stolen, remove it as soon as you can.
+
 ## Groups
 
 Whoever makes a group is in charge of it: they alone invite, remove and rename. Everyone who joins learns the others' names and IDs and connects to them directly. An invitation shows only the group's name and size. Someone who is removed keeps what they already received.

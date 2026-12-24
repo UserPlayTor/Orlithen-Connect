@@ -16,6 +16,8 @@ The installer isn't code-signed yet, so Windows may show a warning: click **More
 2. Click **+** and swap Orlithen IDs with someone you know.
 3. Once they accept, you're connected.
 
+Have a second computer? Install it there, choose **Link to my other device**, and type the code into Settings, Devices on your main one.
+
 You both need the app open for files, calls and most messages. A contact you both share can hold messages while one of you is offline.
 
 ## Good to know
