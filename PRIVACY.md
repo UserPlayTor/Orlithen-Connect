@@ -25,6 +25,14 @@ Message text, names and nicknames are encrypted (XChaCha20-Poly1305) in the loca
 
 This protects a copied database file. It doesn't protect against someone using your unlocked Windows account, or malware running in it. Contact IDs, times, message counts and delivery states aren't encrypted. Use BitLocker or device encryption for full protection of a lost laptop.
 
+## Messages after they're sent
+
+Editing and deleting for everyone ask the other person's app to do the same, once it's connected. They may have read, copied or exported the message before that, and a modified app could ignore the request.
+
+Read receipts and typing are on by default. Switching one off in Settings works both ways. Your profile picture goes only to contacts you've accepted; it's shrunk to a small image first, which removes hidden details such as where a photo was taken.
+
+A chat exported without a password can be read by anyone who gets the file. Notifications show message text unless you change that in Settings, so it can appear on a screen others can see.
+
 ## Groups
 
 Whoever makes a group is in charge of it: they alone invite, remove and rename. Everyone who joins learns the others' names and IDs and connects to them directly. An invitation shows only the group's name and size. Someone who is removed keeps what they already received.
