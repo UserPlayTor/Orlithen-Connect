@@ -1,6 +1,6 @@
 # Orlithen Connect
 
-Private messages, group chats, voice calls and files of any size, sent straight from your computer to the other person's. No account, no ads, no tracking, and no Orlithen server in the middle.
+Private messages, group chats, voice and video calls, screen sharing and files of any size, sent straight from your computer to the other person's. No account, no ads, no tracking, and no Orlithen server in the middle.
 
 By Orlithen-Labs, from the maker of the ORLITHEN browser.
 

@@ -37,7 +37,7 @@ Unlike live connections, held messages don't have forward secrecy: someone who l
 
 ## Calls
 
-Calls travel over the same encrypted connection and are never recorded by the app. The time and length of each call are saved in the conversation on both computers. The microphone is opened only while you're calling, in a call, or testing it in Settings.
+Calls travel over the same encrypted connection and are never recorded by the app. The time and length of each call are saved in the conversation on both computers. The microphone is opened only while you're calling, in a call, or testing it in Settings. The camera and screen are off until you turn them on in a call, and answering a video call doesn't turn on your camera. When you share a screen or window, the other person sees everything on it, notifications included.
 
 ## Files
 
