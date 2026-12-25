@@ -9,9 +9,10 @@ Orlithen Connect has no accounts, analytics, ads or Orlithen-run servers. Orlith
 | n0's lookup service and relays | Your ID, IP address, when you're online, and for relayed links, which IDs talk and how much | Message content and names |
 | People in a group with you | Your name, Orlithen ID, when you're online, usually your IP address, and what you write in the group | Your private chats and other contacts |
 | A helper you chose | Who you wrote to through them, when, and roughly how much | What you wrote |
-| GitHub | Your IP address, when the app checks for updates (you can turn this off in Settings) | Your ID, contacts, messages and files |
+| GitHub | Your IP address, when the app checks for updates (you can turn this off in Settings). The Microsoft Store version never does this | Your ID, contacts, messages and files |
+| Google and Orlithen-Labs, only if you send a report | What you put in the report form, and Google sees your IP address and may ask you to sign in | Anything you don't put in it |
 | Others on your local network | That your ID is on this network | Message content and names |
-| Orlithen-Labs | Nothing | |
+| Orlithen-Labs | Nothing, unless you send a report | |
 
 ## In transit
 
@@ -24,6 +25,8 @@ Compare IDs over a call or in person before trusting a contact with anything sen
 Message text, names and nicknames are encrypted (XChaCha20-Poly1305) in the local database. The keys sit in Windows Credential Manager, or your system keyring on Linux.
 
 This protects a copied database file. It doesn't protect against someone using your unlocked Windows account, or malware running in it. Contact IDs, times, message counts and delivery states aren't encrypted. Use BitLocker or device encryption for full protection of a lost laptop.
+
+Uninstalling the Microsoft Store version deletes its database and settings from this computer. Files you saved to Downloads stay.
 
 ## Messages after they're sent
 

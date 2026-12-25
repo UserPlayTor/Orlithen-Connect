@@ -25,5 +25,6 @@ You both need the app open for files, calls and most messages. A contact you bot
 - Everything between you and a contact is end-to-end encrypted. [PRIVACY.md](PRIVACY.md) explains who can see what, including that direct connections reveal IP addresses.
 - This is an early version and hasn't had an independent security audit. Don't rely on it where your safety depends on it.
 - Nobody can recover your identity for you. Make a backup in Settings.
+- The [community rules](RULES.md) apply to everyone. To report someone, right-click them, the group or a message and choose **Report**.
 
 This page holds releases only; the source code isn't published. Free to use: see [LICENSE](LICENSE). Open-source components are listed in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
